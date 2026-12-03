@@ -1,154 +1,336 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#b9e8dc">
-<meta name="description" content="Suu Sushi: makis, sushi sandwiches, alitas y promociones. Delivery en zonas cercanas a San Juan de Miraflores.">
-<title>Suu Sushi | Makis, alitas y sushi delivery</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{--mint:#b9e8dc;--mint2:#eaf6f1;--green:#286b5c;--deep:#173e35;--ink:#17231f;--muted:#718078;--paper:#f7faf8;--white:#fff;--line:#e3ebe6;--red:#bd4b50;--shadow:0 16px 45px #183b3012}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.container{width:min(1160px,92%);margin:auto}
-.topline{height:4px;background:var(--mint)}header{position:sticky;top:0;z-index:30;background:#f8faf8ed;backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-family:Manrope,sans-serif;font-size:1.28rem;font-weight:800;letter-spacing:-.06em}.brand-icon{width:39px;height:39px;border-radius:12px;background:var(--mint);display:grid;place-items:center;color:var(--deep);font-size:1.1rem}.navlinks{display:flex;gap:27px;color:#53635b;font-size:.9rem;font-weight:700}.navlinks a:hover{color:var(--green)}.btn{border:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 18px;border-radius:6px;background:var(--deep);color:white;font-weight:800;font-size:.9rem;cursor:pointer;transition:.2s}.btn:hover{background:var(--green);transform:translateY(-1px)}.btn-light{background:transparent;color:var(--ink);border:1px solid #cbd8d1}.btn-light:hover{background:white;color:var(--deep)}.cart-trigger{background:var(--mint);color:var(--deep)}.cart-trigger:hover{background:#9dd9c8;color:var(--deep)}.count{display:inline-grid;place-items:center;min-width:21px;height:21px;padding:0 5px;border-radius:20px;background:var(--deep);color:white;font-size:.72rem}
-.hero{padding:76px 0 78px;background:linear-gradient(110deg,#f8faf8 0%,#f1f8f4 58%,#e1f2eb 100%)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{color:var(--green);font-size:.73rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:26px;height:1px;background:#b99660}h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(3rem,6vw,5.35rem);line-height:1;letter-spacing:-.075em;margin:20px 0}h1 em{font-style:normal;color:var(--green)}.hero-copy{max-width:550px;color:var(--muted);font-size:1.06rem;line-height:1.8}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.hero-meta{margin-top:24px;color:#718078;font-size:.82rem}.hero-visual{height:380px;display:grid;place-items:center;background:linear-gradient(145deg,#c9ece1,#a5d9ca);position:relative;overflow:hidden}.hero-visual:before,.hero-visual:after{content:"";position:absolute;width:340px;height:340px;border:1px solid #ffffff8a;border-radius:50%}.hero-visual:after{width:440px;height:440px}.plate{width:245px;height:245px;border-radius:50%;background:#fff;border:12px solid #f1f1eb;display:grid;place-items:center;z-index:1;font-size:100px;box-shadow:0 25px 50px #315b4d30;transform:rotate(-7deg)}.visual-label{position:absolute;z-index:2;right:17px;bottom:17px;background:#ffffffed;padding:12px 15px;font-size:.73rem;font-weight:800;letter-spacing:.1em;color:var(--deep)}
-.trust{background:var(--deep);color:white}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);padding:20px 0}.trust-item{text-align:center;border-right:1px solid #ffffff2b;font-size:.87rem;font-weight:700}.trust-item:last-child{border:0}.trust-item b{color:var(--mint);margin-right:8px}
-section.content{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 35px}.section-head .eyebrow{justify-content:center;margin-bottom:13px}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.08;letter-spacing:-.065em;margin:0 0 12px}.section-head p{color:var(--muted);line-height:1.75;margin:0}.subhead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:34px 0 17px}.subhead h3{font-size:1.35rem;margin:0;letter-spacing:-.04em}.subhead p{margin:0;color:var(--muted);font-size:.82rem}
-.search-wrap{max-width:470px;margin:0 auto 22px}.search{width:100%;padding:13px 17px;border:1px solid #d5e1da;border-radius:5px;background:white;outline:none}.search:focus{border-color:var(--green);box-shadow:0 0 0 3px #b9e8dc66}
-.filter-row{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 26px}.filter{border:1px solid #d7e2dc;background:white;color:#526159;padding:9px 14px;border-radius:30px;font-size:.8rem;font-weight:800;cursor:pointer}.filter.active,.filter:hover{background:var(--deep);border-color:var(--deep);color:white}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.item-card{background:white;border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;min-height:205px;box-shadow:0 4px 15px #183b3005;transition:.2s}.item-card:hover{transform:translateY(-3px);border-color:#b6d9cc;box-shadow:var(--shadow)}.item-top{display:flex;justify-content:space-between;gap:10px;align-items:start}.item-card h3{font-size:1rem;line-height:1.3;margin:0;letter-spacing:-.025em}.price{white-space:nowrap;color:var(--green);font-weight:800;font-size:.88rem}.item-card p{color:var(--muted);font-size:.84rem;line-height:1.65;margin:11px 0 17px;flex:1}.item-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;color:#87938d;font-size:.75rem;font-weight:700}.add{border:1px solid var(--green);background:transparent;color:var(--green);border-radius:4px;padding:8px 11px;font-size:.77rem;font-weight:800;cursor:pointer}.add:hover{background:var(--green);color:white}
-.promo-card{background:var(--deep);color:white;padding:22px;display:flex;flex-direction:column;min-height:220px;position:relative}.promo-card.featured{background:var(--mint);color:var(--deep)}.promo-label{font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}.featured .promo-label{color:var(--green)}.promo-card h3{font-size:1.2rem;margin:0 0 9px}.promo-card ul{margin:0 0 18px;padding-left:17px;color:#d1dfd8;font-size:.83rem;line-height:1.75;flex:1}.featured ul{color:#36584c}.promo-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #ffffff2b;padding-top:14px}.featured .promo-bottom{border-color:#17483d30}.promo-price{font-family:Manrope,sans-serif;font-size:1.28rem;font-weight:800;color:var(--mint)}.featured .promo-price{color:var(--deep)}.promo-card .add{border-color:var(--mint);color:var(--mint)}.promo-card .add:hover{background:var(--mint);color:var(--deep)}.featured .add{border-color:var(--deep);color:var(--deep)}.featured .add:hover{background:var(--deep);color:white}
-.split-panels{display:grid;grid-template-columns:1fr 1fr;gap:17px;margin-top:25px}.panel{background:white;border:1px solid var(--line);padding:23px}.panel h3{font-size:1.15rem;margin:0 0 14px}.price-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.price-row:last-child{border:0}.price-row strong{font-size:.88rem}.price-row small{display:block;color:var(--muted);font-size:.75rem;margin-top:3px}.price-row b{color:var(--green);white-space:nowrap}
-.sandwich-note{margin-top:18px;background:var(--mint2);border:1px solid #dcece5;padding:22px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}.sandwich-note h3{margin:0 0 6px;font-size:1.15rem}.sandwich-note p{margin:0;color:#596a62;font-size:.87rem;line-height:1.7}.sandwich-note strong{font-family:Manrope,sans-serif;color:var(--green-dark);font-size:1.4rem;white-space:nowrap}
-.extras-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.extra-panel{background:white;border:1px solid var(--line);padding:23px}.extra-panel h3{margin:0 0 17px;font-size:1.15rem}.extra-item{padding:13px 0;border-top:1px solid var(--line)}.extra-item:first-of-type{border-top:0;padding-top:0}.extra-item-head{display:flex;justify-content:space-between;gap:10px;font-size:.87rem;font-weight:800}.extra-item p{font-size:.8rem;color:var(--muted);line-height:1.6;margin:6px 0 10px}.button-pair{display:flex;gap:7px;flex-wrap:wrap}
-.about{background:white}.about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.about-mark{min-height:270px;background:var(--mint2);display:grid;place-items:center;color:var(--green);font-size:82px;font-family:serif}.about-copy p{color:var(--muted);line-height:1.8}.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}.about-point{border-top:1px solid var(--line);padding-top:12px;font-size:.86rem;font-weight:800}.about-point small{display:block;color:var(--muted);font-weight:400;margin-top:5px}
-.delivery{background:var(--mint);padding:66px 0}.delivery-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}.delivery-copy p{color:#3f6256;line-height:1.8;max-width:620px}.delivery-card{background:#ffffffc9;padding:26px}.delivery-card strong{font-family:Manrope,sans-serif;font-size:3rem;letter-spacing:-.07em;color:var(--deep);display:block}.delivery-card span{font-weight:800}.delivery-card p{font-size:.85rem;color:#5b7168;line-height:1.65}
-.final-cta{background:var(--ink);color:white;padding:64px 20px;text-align:center}.final-cta .eyebrow{justify-content:center;color:var(--mint)}.final-cta h2{margin:14px 0}.final-cta p{color:#b8c5be;line-height:1.7}.final-cta .btn{background:var(--mint);color:var(--deep);margin-top:10px}footer{background:#111b17;color:#aebbb4;padding:25px 0;font-size:.8rem}.footer-row{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.footer-brand{color:white;font-weight:800;letter-spacing:.04em}
-.wa-float{position:fixed;right:19px;bottom:18px;z-index:15;border-radius:40px;background:#1e9e69;color:white;padding:13px 17px;font-size:.85rem;font-weight:800;box-shadow:0 8px 25px #0002}
-.overlay{position:fixed;inset:0;background:#07100dcc;z-index:50;display:none;justify-content:flex-end}.overlay.open{display:flex}.drawer{width:min(440px,100%);height:100%;background:white;padding:22px;display:flex;flex-direction:column;box-shadow:-15px 0 40px #0002}.drawer-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:15px}.drawer-head h3{margin:0;font-size:1.25rem}.close{border:0;background:transparent;font-size:1.7rem;cursor:pointer;color:var(--ink)}.cart-items{overflow:auto;flex:1;padding:12px 0}.empty{color:var(--muted);text-align:center;padding:35px 10px;font-size:.9rem}.cart-line{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.cart-line strong{font-size:.86rem}.cart-line small{display:block;color:var(--green);font-weight:800;margin-top:4px}.qty{display:flex;align-items:center;gap:8px}.qty button{width:27px;height:27px;border:1px solid #cbd8d1;background:white;border-radius:50%;cursor:pointer;font-weight:800}.drawer-foot{border-top:1px solid var(--line);padding-top:14px}.notes{width:100%;resize:vertical;min-height:66px;padding:10px;border:1px solid #d5e1da;border-radius:4px;margin-bottom:12px}.total{display:flex;justify-content:space-between;font-weight:800;margin-bottom:13px}.total strong{color:var(--green);font-size:1.15rem}.checkout{width:100%}
-@media(max-width:850px){.navlinks{display:none}.hero-grid,.about-grid,.delivery-grid{grid-template-columns:1fr;gap:30px}.hero{padding:55px 0}.hero-visual{height:300px}.trust-grid{grid-template-columns:1fr;padding:8px 0}.trust-item{padding:12px;border:0;border-bottom:1px solid #ffffff2b}.trust-item:last-child{border:0}.cards,.extras-grid{grid-template-columns:repeat(2,1fr)}.content{padding:60px 0!important}}
-@media(max-width:560px){nav{height:67px}.brand{font-size:1.1rem}.brand-icon{width:35px;height:35px}.nav-cta{font-size:.78rem;padding:10px 12px}.hero-actions .btn{width:100%}.hero-visual{height:260px}.plate{width:190px;height:190px;font-size:78px}.cards,.extras-grid,.split-panels{grid-template-columns:1fr}.item-card{min-height:0}.sandwich-note{grid-template-columns:1fr}.about-points{grid-template-columns:1fr}.footer-row{flex-direction:column}.wa-float{right:12px;bottom:12px;padding:11px 13px}}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suu Sushi Delivery | Makis, Alitas y Promos en Lima Sur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --mint-50: #effdf6; --mint-100: #d5f9e8; --mint-200: #aef2d4; --mint-300: #80e6bc;
+      --mint-400: #48d19c; --mint-500: #22b57e; --mint-600: #159265; --dark-950: #090d0b;
+      --dark-900: #111714; --dark-800: #1a241f; --dark-700: #26352e; --festive-red: #e11d48;
+      --festive-gold: #facc15; --white: #ffffff; --text-muted: #9eb3a8;
+      --shadow-glow: 0 0 28px rgba(128, 230, 188, 0.25); --radius-lg: 20px;
+      --radius-md: 14px; --radius-pill: 999px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--dark-950); color: var(--white); line-height: 1.5; overflow-x: hidden; }
+    h1, h2, h3, .brand-font { font-family: 'Fredoka', sans-serif; letter-spacing: 0.01em; }
+    .top-bar { background: linear-gradient(90deg, var(--mint-400), var(--mint-200), var(--mint-400)); color: var(--dark-950); text-align: center; padding: 0.55rem 1rem; font-weight: 800; font-size: 0.88rem; display: flex; justify-content: center; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
+    .top-bar span.badge-red { background-color: var(--festive-red); color: var(--white); padding: 0.15rem 0.6rem; border-radius: var(--radius-pill); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    header { position: sticky; top: 0; z-index: 100; background: rgba(9, 13, 11, 0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(128, 230, 188, 0.18); }
+    .nav-container { max-width: 1240px; margin: 0 auto; padding: 0.85rem 1.25rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .logo-wrap { display: flex; align-items: center; gap: 0.85rem; text-decoration: none; color: var(--white); }
+    .logo-icon { position: relative; width: 48px; height: 48px; background: var(--dark-900); border: 4px solid var(--white); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 15px rgba(128, 230, 188, 0.35); }
+    .logo-icon::before { content: ""; width: 24px; height: 24px; background: var(--mint-300); border-radius: 50%; border: 3px solid var(--white); }
+    .santa-hat { position: absolute; top: -11px; left: -8px; font-size: 1.35rem; transform: rotate(-22deg); filter: drop-shadow(0 2px 3px rgba(0,0,0,0.6)); }
+    .logo-text { display: flex; flex-direction: column; line-height: 1; }
+    .logo-text strong { font-family: 'Fredoka', sans-serif; font-size: 1.45rem; color: var(--white); }
+    .logo-text strong span { color: var(--mint-300); }
+    .logo-text small { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.18em; color: var(--mint-200); font-weight: 700; margin-top: 2px; }
+    .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+    .nav-links a { color: var(--mint-100); text-decoration: none; font-weight: 600; font-size: 0.95rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--mint-300); }
+    .nav-actions { display: flex; align-items: center; gap: 0.75rem; }
+    .btn-cart { background: var(--dark-800); border: 1.5px solid var(--mint-300); color: var(--white); padding: 0.55rem 1rem; border-radius: var(--radius-pill); font-weight: 700; font-size: 0.9rem; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: all 0.2s; }
+    .btn-cart:hover { background: var(--mint-300); color: var(--dark-950); }
+    .cart-count { background: var(--festive-red); color: var(--white); font-size: 0.75rem; padding: 0.1rem 0.48rem; border-radius: var(--radius-pill); }
+    .hero { position: relative; background: radial-gradient(circle at 80% 25%, rgba(128, 230, 188, 0.28) 0%, rgba(17, 23, 20, 0.95) 55%, var(--dark-950) 100%); padding: 4rem 1.25rem 4.5rem; border-bottom: 2px solid rgba(128, 230, 188, 0.2); overflow: hidden; }
+    .hero-grid { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 2.5rem; align-items: center; }
+    .delivery-pill { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(128, 230, 188, 0.15); border: 1px solid var(--mint-300); color: var(--mint-200); padding: 0.45rem 1rem; border-radius: var(--radius-pill); font-weight: 700; font-size: 0.85rem; margin-bottom: 1.25rem; }
+    .hero h1 { font-size: clamp(2.3rem, 4.5vw, 3.7rem); line-height: 1.08; margin-bottom: 1.1rem; text-transform: uppercase; }
+    .hero h1 span { color: var(--mint-300); display: block; }
+    .hero p { color: var(--mint-100); font-size: 1.08rem; max-width: 560px; margin-bottom: 1.75rem; }
+    .hero-cta-group { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 2rem; }
+    .btn-whatsapp { background: linear-gradient(135deg, var(--mint-300), var(--mint-400)); color: var(--dark-950); text-decoration: none; font-weight: 800; padding: 0.95rem 1.65rem; border-radius: var(--radius-pill); display: inline-flex; align-items: center; gap: 0.6rem; font-size: 1rem; box-shadow: var(--shadow-glow); transition: transform 0.2s, box-shadow 0.2s; border: none; cursor: pointer; }
+    .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 0 35px rgba(128, 230, 188, 0.45); }
+    .btn-outline { border: 2px solid var(--mint-300); color: var(--mint-200); text-decoration: none; font-weight: 700; padding: 0.88rem 1.5rem; border-radius: var(--radius-pill); transition: all 0.2s; }
+    .btn-outline:hover { background: rgba(128, 230, 188, 0.14); color: var(--white); }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 1.25rem; font-size: 0.9rem; color: var(--text-muted); border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1.25rem; }
+    .hero-meta div { display: flex; align-items: center; gap: 0.45rem; }
+    .hero-meta strong { color: var(--white); }
+    .hero-card { background: linear-gradient(160deg, var(--mint-200) 0%, var(--mint-300) 100%); color: var(--dark-950); border-radius: var(--radius-lg); padding: 2rem; position: relative; box-shadow: 0 20px 45px rgba(0, 0, 0, 0.55); border: 3px solid var(--white); }
+    .hero-card-ribbon { position: absolute; top: -14px; right: 20px; background: var(--festive-red); color: var(--white); font-weight: 800; font-size: 0.8rem; padding: 0.35rem 0.95rem; border-radius: var(--radius-pill); box-shadow: 0 4px 12px rgba(225, 29, 72, 0.4); }
+    .hero-card h2 { font-size: 1.9rem; margin-bottom: 0.35rem; }
+    .hero-card .subtitle { font-weight: 700; color: var(--dark-800); margin-bottom: 1rem; font-size: 0.95rem; }
+    .hero-card ul { list-style: none; margin-bottom: 1.35rem; display: grid; gap: 0.45rem; font-weight: 600; }
+    .hero-card ul li::before { content: "✦ "; color: var(--festive-red); font-weight: 900; }
+    .hero-price-box { background: var(--dark-950); color: var(--mint-300); border-radius: var(--radius-md); padding: 0.85rem 1.25rem; display: flex; justify-content: space-between; align-items: center; }
+    .hero-price-box span { font-family: 'Fredoka', sans-serif; font-size: 2rem; font-weight: 700; }
+    section { padding: 4.5rem 1.25rem; }
+    .container { max-width: 1240px; margin: 0 auto; }
+    .section-header { text-align: center; margin-bottom: 2.75rem; }
+    .section-tag { display: inline-block; background: rgba(128, 230, 188, 0.16); color: var(--mint-300); border: 1px solid rgba(128, 230, 188, 0.35); padding: 0.3rem 0.9rem; border-radius: var(--radius-pill); font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.65rem; }
+    .section-header h2 { font-size: clamp(1.9rem, 3.5vw, 2.75rem); color: var(--white); margin-bottom: 0.5rem; }
+    .section-header p { color: var(--text-muted); max-width: 640px; margin: 0 auto; }
+    .promos-section { background: linear-gradient(180deg, var(--dark-950) 0%, var(--dark-900) 100%); }
+    .promos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; margin-bottom: 3rem; }
+    .promo-card { background: var(--dark-800); border: 2px solid rgba(128, 230, 188, 0.3); border-radius: var(--radius-lg); padding: 1.65rem; display: flex; flex-direction: column; justify-content: space-between; position: relative; transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s; }
+    .promo-card:hover { transform: translateY(-5px); border-color: var(--mint-300); box-shadow: var(--shadow-glow); }
+    .promo-card.mint-card { background: linear-gradient(180deg, var(--mint-100) 0%, var(--mint-200) 100%); color: var(--dark-950); border-color: var(--white); }
+    .promo-badge { position: absolute; top: -12px; left: 18px; background: var(--mint-300); color: var(--dark-950); font-weight: 800; font-size: 0.75rem; padding: 0.25rem 0.75rem; border-radius: var(--radius-pill); text-transform: uppercase; }
+    .promo-badge.red { background: var(--festive-red); color: var(--white); }
+    .promo-card h3 { font-size: 1.55rem; margin-top: 0.4rem; margin-bottom: 0.65rem; }
+    .promo-details { list-style: none; font-size: 0.94rem; margin-bottom: 1.25rem; display: grid; gap: 0.35rem; }
+    .promo-details li::before { content: "• "; font-weight: 900; color: var(--mint-400); }
+    .mint-card .promo-details li::before { color: var(--festive-red); }
+    .promo-footer { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-top: 1rem; border-top: 1px solid rgba(128, 230, 188, 0.2); }
+    .mint-card .promo-footer { border-top-color: rgba(9, 13, 11, 0.15); }
+    .price-pill { background: var(--mint-300); color: var(--dark-950); font-family: 'Fredoka', sans-serif; font-size: 1.45rem; font-weight: 700; padding: 0.3rem 0.9rem; border-radius: var(--radius-pill); }
+    .mint-card .price-pill { background: var(--dark-950); color: var(--mint-300); }
+    .btn-add { background: transparent; border: 1.5px solid var(--mint-300); color: var(--mint-300); padding: 0.5rem 0.95rem; border-radius: var(--radius-pill); font-weight: 700; font-size: 0.85rem; cursor: pointer; transition: all 0.2s; }
+    .btn-add:hover { background: var(--mint-300); color: var(--dark-950); }
+    .mint-card .btn-add { border-color: var(--dark-950); color: var(--dark-950); }
+    .mint-card .btn-add:hover { background: var(--dark-950); color: var(--mint-200); }
+    .tables-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.75rem; }
+    .promo-box-panel { background: var(--dark-800); border: 2px solid var(--mint-300); border-radius: var(--radius-lg); padding: 1.75rem; box-shadow: var(--shadow-glow); }
+    .promo-box-panel h3 { font-size: 1.5rem; color: var(--mint-300); margin-bottom: 1.1rem; display: flex; align-items: center; gap: 0.5rem; }
+    .promo-row { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 0; border-bottom: 1px dashed rgba(128, 230, 188, 0.25); gap: 0.75rem; }
+    .promo-row:last-child { border-bottom: none; }
+    .promo-row-info strong { display: block; font-size: 1.02rem; color: var(--white); }
+    .promo-row-info span { font-size: 0.85rem; color: var(--mint-200); }
+    .promo-row-action { display: flex; align-items: center; gap: 0.65rem; flex-shrink: 0; }
+    .promo-row-price { font-family: 'Fredoka', sans-serif; font-size: 1.2rem; color: var(--mint-300); font-weight: 700; }
+    .makis-section { background: linear-gradient(180deg, var(--mint-100) 0%, var(--mint-200) 100%); color: var(--dark-950); }
+    .makis-section .section-tag { background: var(--dark-950); color: var(--mint-300); }
+    .makis-section .section-header h2 { color: var(--dark-950); }
+    .makis-section .section-header p { color: var(--dark-800); font-weight: 500; }
+    .search-filter-bar { max-width: 540px; margin: 0 auto 2.25rem; }
+    .search-input { width: 100%; padding: 0.9rem 1.35rem; border-radius: var(--radius-pill); border: 2px solid var(--dark-950); background: var(--white); color: var(--dark-950); font-size: 1rem; font-family: inherit; outline: none; box-shadow: 0 8px 20px rgba(9, 13, 11, 0.1); }
+    .search-input:focus { border-color: var(--festive-red); }
+    .makis-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.25rem; }
+    .maki-card { background: var(--white); border-radius: var(--radius-md); padding: 1.35rem; border: 2px solid rgba(9, 13, 11, 0.12); display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, box-shadow 0.2s; }
+    .maki-card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(9, 13, 11, 0.15); border-color: var(--dark-950); }
+    .maki-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem; }
+    .maki-header h3 { font-size: 1.22rem; color: var(--dark-950); }
+    .maki-price-tag { background: var(--dark-950); color: var(--mint-300); font-weight: 800; font-size: 0.85rem; padding: 0.25rem 0.65rem; border-radius: var(--radius-pill); white-space: nowrap; }
+    .maki-desc { font-size: 0.9rem; color: #33413a; margin-bottom: 1rem; }
+    .maki-footer { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; font-weight: 700; color: var(--mint-600); }
+    .extras-section { background: var(--dark-950); }
+    .extras-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 1.75rem; }
+    .category-card { background: var(--dark-900); border: 1.5px solid rgba(128, 230, 188, 0.28); border-radius: var(--radius-lg); padding: 1.75rem; }
+    .category-card h3 { font-size: 1.65rem; color: var(--mint-300); margin-bottom: 1.25rem; padding-bottom: 0.65rem; border-bottom: 2px solid rgba(128, 230, 188, 0.2); }
+    .menu-item-row { margin-bottom: 1.25rem; padding-bottom: 1.1rem; border-bottom: 1px solid rgba(255, 255, 255, 0.08); }
+    .menu-item-row:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+    .menu-item-top { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; margin-bottom: 0.3rem; }
+    .menu-item-top strong { font-size: 1.05rem; color: var(--white); }
+    .menu-item-top span { font-family: 'Fredoka', sans-serif; color: var(--mint-300); font-weight: 700; font-size: 1.1rem; white-space: nowrap; }
+    .menu-item-row p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 0.6rem; }
+    .dual-btns { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .delivery-banner { background: linear-gradient(135deg, var(--mint-300), var(--mint-200)); color: var(--dark-950); border-radius: var(--radius-lg); padding: 2.5rem; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 2rem; align-items: center; margin-top: 3.5rem; border: 3px solid var(--white); }
+    .delivery-banner h3 { font-size: 2rem; margin-bottom: 0.5rem; }
+    .delivery-banner p { font-weight: 600; color: var(--dark-800); }
+    footer { background: #050806; border-top: 2px solid var(--mint-300); padding: 2.5rem 1.25rem; text-align: center; }
+    .footer-info { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1.5rem; font-weight: 700; font-size: 1rem; margin-bottom: 1rem; }
+    .footer-info a { color: var(--mint-300); text-decoration: none; }
+    .whatsapp-float { position: fixed; bottom: 22px; right: 22px; background: #25d366; color: var(--dark-950); font-weight: 800; padding: 0.85rem 1.3rem; border-radius: var(--radius-pill); text-decoration: none; display: flex; align-items: center; gap: 0.55rem; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); z-index: 90; transition: transform 0.2s; }
+    .whatsapp-float:hover { transform: scale(1.05); }
+    .cart-overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.75); display: none; justify-content: flex-end; z-index: 200; }
+    .cart-overlay.open { display: flex; }
+    .cart-drawer { width: 100%; max-width: 420px; background: var(--dark-900); border-left: 2px solid var(--mint-300); height: 100%; display: flex; flex-direction: column; padding: 1.5rem; }
+    .cart-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 1rem; border-bottom: 1px solid rgba(128, 230, 188, 0.25); }
+    .close-cart { background: none; border: none; color: var(--white); font-size: 1.6rem; cursor: pointer; }
+    .cart-items { flex: 1; overflow-y: auto; padding: 1rem 0; display: flex; flex-direction: column; gap: 0.85rem; }
+    .cart-item { background: var(--dark-800); padding: 0.85rem; border-radius: var(--radius-md); display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; }
+    .cart-item-qty { display: flex; align-items: center; gap: 0.45rem; }
+    .qty-btn { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--mint-300); background: transparent; color: var(--mint-300); font-weight: 800; cursor: pointer; }
+    .cart-footer { border-top: 1px solid rgba(128, 230, 188, 0.25); padding-top: 1rem; }
+    .cart-notes { width: 100%; background: var(--dark-800); border: 1px solid rgba(128, 230, 188, 0.35); border-radius: var(--radius-md); color: var(--white); padding: 0.65rem; font-family: inherit; font-size: 0.88rem; margin-bottom: 0.85rem; resize: none; }
+    @media (max-width: 900px) { .hero-grid, .delivery-banner { grid-template-columns: 1fr; } .nav-links { display: none; } }
+  </style>
 </head>
 <body>
-<div class="topline"></div>
-<header><div class="container"><nav>
-<a class="brand" href="#inicio"><span class="brand-icon">S</span><span>SUU SUSHI</span></a>
-<div class="navlinks"><a href="#promos">Promociones</a><a href="#makis">Makis</a><a href="#extras">Complementos</a><a href="#delivery">Delivery</a></div>
-<button class="btn cart-trigger" onclick="toggleCart()">Mi pedido <span class="count" id="cartCount">0</span></button>
-</nav></div></header>
-<main id="inicio">
-<section class="hero"><div class="container hero-grid">
-<div><div class="eyebrow">Sushi & delivery · San Juan de Miraflores</div><h1>Una buena elección.<br><em>Un gran antojo.</em></h1><p class="hero-copy">Makis, sushi sandwiches, alitas y promociones para disfrutar en casa. Explora la carta, arma tu pedido y coordina tu entrega directamente con Suu Sushi.</p>
-<div class="hero-actions"><a class="btn" href="https://wa.me/51903570494?text=Hola%20Suu%20Sushi%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Pedir por WhatsApp ↗</a><a class="btn btn-light" href="#makis">Ver la carta</a></div><div class="hero-meta">Atención exclusivamente por delivery · Pedidos: 903 570 494</div></div>
-<div class="hero-visual"><div class="plate">🍣</div><div class="visual-label">SUU SUSHI · DELIVERY</div></div>
-</div></section>
-<div class="trust"><div class="container trust-grid"><div class="trust-item"><b>01</b> Variedad para elegir</div><div class="trust-item"><b>02</b> Pedido directo por WhatsApp</div><div class="trust-item"><b>03</b> Delivery en zonas cercanas</div></div></div>
-<section class="content" id="promos"><div class="container">
-<div class="section-head"><div class="eyebrow">Para compartir</div><h2>Promociones y combos</h2><p>Elige una de nuestras combinaciones. Si incluye makis, indica los sabores que prefieres en las notas del pedido.</p></div>
-<div class="cards" id="promoGrid"></div>
-<div class="split-panels">
-<div class="panel"><h3>Promociones de solo makis</h3>
-<div class="price-row"><div><strong>20 piezas</strong><small>2 variedades a elegir</small></div><b>S/ 36.00 <button class="add" onclick="addItem('Promo 20 piezas de makis (2 variedades)',36)">+</button></b></div>
-<div class="price-row"><div><strong>30 piezas</strong><small>3 variedades a elegir</small></div><b>S/ 46.00 <button class="add" onclick="addItem('Promo 30 piezas de makis (3 variedades)',46)">+</button></b></div>
-<div class="price-row"><div><strong>40 piezas</strong><small>4 variedades a elegir</small></div><b>S/ 58.00 <button class="add" onclick="addItem('Promo 40 piezas de makis (4 variedades)',58)">+</button></b></div>
-<div class="price-row"><div><strong>50 piezas</strong><small>5 variedades a elegir</small></div><b>S/ 70.00 <button class="add" onclick="addItem('Promo 50 piezas de makis (5 variedades)',70)">+</button></b></div>
-<div class="price-row"><div><strong>60 piezas</strong><small>6 variedades a elegir</small></div><b>S/ 80.00 <button class="add" onclick="addItem('Promo 60 piezas de makis (6 variedades)',80)">+</button></b></div>
-</div>
-<div class="panel"><h3>Promociones extras</h3>
-<div class="price-row"><div><strong>20 makis · 2 sabores</strong><small>Válido martes y jueves</small></div><b>S/ 25.00 <button class="add" onclick="addItem('Promo extra 20 makis (martes y jueves)',25)">+</button></b></div>
-<div class="price-row"><div><strong>20 makis + 6 alitas BBQ</strong><small>Válido todos los días</small></div><b>S/ 47.00 <button class="add" onclick="addItem('Promo extra 20 makis + 6 alitas BBQ',47)">+</button></b></div>
-<div class="price-row"><div><strong>30 makis + 6 alitas BBQ</strong><small>Válido todos los días</small></div><b>S/ 57.90 <button class="add" onclick="addItem('Promo extra 30 makis + 6 alitas BBQ',57.90)">+</button></b></div>
-</div></div>
-</div></section>
-<section class="content" id="makis" style="background:var(--mint2)"><div class="container">
-<div class="section-head"><div class="eyebrow">28 variedades</div><h2>Nuestra carta de makis</h2><p>Presentación individual de 10 piezas. Cada variedad tiene un precio de S/ 18.90.</p></div>
-<div class="search-wrap"><input class="search" id="makiSearch" type="search" placeholder="Buscar maki por nombre o ingrediente…" oninput="renderMakis()"></div>
-<div class="filter-row"><button class="filter active" data-filter="all" onclick="setFilter('all',this)">Todos</button><button class="filter" data-filter="pescado" onclick="setFilter('pescado',this)">Pescado</button><button class="filter" data-filter="furai" onclick="setFilter('furai',this)">Furai / crispy</button><button class="filter" data-filter="especial" onclick="setFilter('especial',this)">Especiales</button></div>
-<div class="cards" id="makiGrid"></div>
-</div></section>
-<section class="content" id="extras"><div class="container">
-<div class="section-head"><div class="eyebrow">Más para disfrutar</div><h2>Sushi sandwiches, alitas y bebidas</h2><p>Complementa tu pedido con otras preparaciones de Suu Sushi.</p></div>
-<div class="sandwich-note"><div><h3>Sushi sandwich</h3><p>Preparación de sushi —no de pan— rellena de queso crema, palta y salmón, frita por fuera. También disponible en versión Furai Mango, con mango en el relleno.</p></div><strong>S/ 22.00 c/u</strong></div>
-<div class="extras-grid" style="margin-top:18px">
-<div class="extra-panel"><h3>Sushi sandwiches</h3>
-<div class="extra-item"><div class="extra-item-head"><span>Sanduiinch</span><b>S/ 22.00</b></div><p>Queso crema, palta y salmón; frito por fuera.</p><button class="add" onclick="addItem('Sanduiinch (queso crema, palta y salmón)',22)">Agregar</button></div>
-<div class="extra-item"><div class="extra-item-head"><span>Sanduiinch Furai Mango</span><b>S/ 22.00</b></div><p>Mango, queso crema, palta y salmón; frito por fuera.</p><button class="add" onclick="addItem('Sanduiinch Furai Mango',22)">Agregar</button></div>
-</div>
-<div class="extra-panel"><h3>Alitas con papas nativas</h3>
-<div class="extra-item"><div class="extra-item-head"><span>Acevichadas</span><b>S/ 20 / 40</b></div><p>6 o 12 piezas con papas nativas.</p><div class="button-pair"><button class="add" onclick="addItem('Alitas acevichadas 6 piezas + papas nativas',20)">6 pzs · S/20</button><button class="add" onclick="addItem('Alitas acevichadas 12 piezas + papas nativas',40)">12 pzs · S/40</button></div></div>
-<div class="extra-item"><div class="extra-item-head"><span>BBQ</span><b>S/ 20 / 40</b></div><p>6 o 12 piezas con papas nativas.</p><div class="button-pair"><button class="add" onclick="addItem('Alitas BBQ 6 piezas + papas nativas',20)">6 pzs · S/20</button><button class="add" onclick="addItem('Alitas BBQ 12 piezas + papas nativas',40)">12 pzs · S/40</button></div></div>
-<div class="extra-item"><div class="extra-item-head"><span>Búffalo picante</span><b>S/ 20 / 40</b></div><p>6 o 12 piezas con papas nativas.</p><div class="button-pair"><button class="add" onclick="addItem('Alitas Búffalo 6 piezas + papas nativas',20)">6 pzs · S/20</button><button class="add" onclick="addItem('Alitas Búffalo 12 piezas + papas nativas',40)">12 pzs · S/40</button></div></div>
-<div class="extra-item"><div class="extra-item-head"><span>Crispy</span><b>S/ 20 / 40</b></div><p>6 o 12 piezas con papas nativas y salsa Spicy.</p><div class="button-pair"><button class="add" onclick="addItem('Alitas Crispy 6 piezas + papas nativas y salsa Spicy',20)">6 pzs · S/20</button><button class="add" onclick="addItem('Alitas Crispy 12 piezas + papas nativas y salsa Spicy',40)">12 pzs · S/40</button></div></div>
-</div>
-<div class="extra-panel"><h3>Bebidas y extras</h3>
-<div class="extra-item"><div class="extra-item-head"><span>Pepsi 1 litro</span><b>S/ 6.00</b></div><button class="add" onclick="addItem('Pepsi 1 litro',6)">Agregar</button></div>
-<div class="extra-item"><div class="extra-item-head"><span>Inca Kola 300 ml</span><b>S/ 3.50</b></div><button class="add" onclick="addItem('Inca Kola 300 ml',3.5)">Agregar</button></div>
-<div class="extra-item"><div class="extra-item-head"><span>Salsa extra</span><b>S/ 2.00</b></div><p>Acevichada, maracuyá, taré o spicy.</p><button class="add" onclick="addItem('Salsa extra',2)">Agregar</button></div>
-</div>
-</div></div></section>
-<section class="content" style="background:white" id="nosotros"><div class="container about-grid">
-<div class="about-mark">寿司</div><div><div class="eyebrow">Conoce Suu Sushi</div><h2>Una experiencia pensada para disfrutar en casa.</h2><p style="color:var(--muted);line-height:1.8">Suu Sushi es un emprendimiento con atención exclusivamente por delivery desde San Juan de Miraflores, Lima. Revisa nuestras opciones, escríbenos y coordinamos tu entrega.</p><div class="about-points"><div class="about-point">Atención por WhatsApp<small>Consultas y coordinación de pedidos.</small></div><div class="about-point">Preparaciones variadas<small>Makis, sushi sandwiches, alitas y combos.</small></div></div></div>
-</div></section>
-<section class="delivery" id="delivery"><div class="container delivery-grid"><div class="delivery-copy"><div class="eyebrow">Zona de reparto</div><h2>Tu pedido, más cerca.</h2><p>Atendemos zonas aledañas en un radio aproximado de 5 km, tomando como referencia 5 de Mayo, San Juan de Miraflores, Lima. Escríbenos tu ubicación para confirmar cobertura y consultar el costo de envío.</p><a class="btn" href="https://wa.me/51903570494?text=Hola%2C%20quiero%20confirmar%20si%20llegan%20a%20mi%20ubicaci%C3%B3n.%20Mi%20direcci%C3%B3n%20es%3A" target="_blank" rel="noopener">Consultar cobertura ↗</a></div><div class="delivery-card"><strong>5 km</strong><span>Radio aproximado de atención</span><p>Punto de referencia: 5 de Mayo · San Juan de Miraflores. La cobertura se confirma según la dirección del pedido.</p></div></div></section>
-<section class="final-cta"><div class="container"><div class="eyebrow">Estamos para atenderte</div><h2>¿Qué se te antoja hoy?</h2><p>Arma tu pedido y envíanoslo por WhatsApp. Confirmaremos sabores, disponibilidad y cobertura.</p><a class="btn" href="https://wa.me/51903570494?text=Hola%20Suu%20Sushi%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Hablar con Suu Sushi ↗</a></div></section>
-</main>
-<footer><div class="container footer-row"><span class="footer-brand">SUU SUSHI</span><span>San Juan de Miraflores · Lima, Perú</span><span>Atención 100 % delivery · © <span id="year"></span></span></div></footer>
-<a class="wa-float" href="https://wa.me/51903570494?text=Hola%20Suu%20Sushi%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">WhatsApp · 903 570 494</a>
-<div class="overlay" id="cartOverlay" onclick="if(event.target===this)toggleCart()"><aside class="drawer" role="dialog" aria-modal="true" aria-label="Tu pedido"><div class="drawer-head"><h3>Tu pedido</h3><button class="close" onclick="toggleCart()" aria-label="Cerrar">&times;</button></div><div class="cart-items" id="cartItems"><p class="empty">Aún no agregas productos.</p></div><div class="drawer-foot"><textarea class="notes" id="orderNotes" placeholder="Sabores elegidos, distrito, dirección y referencias…"></textarea><div class="total"><span>Total estimado</span><strong id="cartTotal">S/ 0.00</strong></div><button class="btn checkout" onclick="sendOrder()">Enviar pedido por WhatsApp ↗</button></div></aside></div>
-<script>
-const phone="51903570494";
-const promos=[
-{name:"Promo 1 · 30 piezas + 4 alitas",desc:["30 makis (sabores a elegir)","4 alitas BBQ","Inca Kola 300 ml de regalo"],price:45.90},
-{name:"Promo 2 · 20 piezas + 4 alitas",desc:["20 makis (sabores a elegir)","4 alitas BBQ","Inca Kola 300 ml de regalo"],price:37.90},
-{name:"Combo Crush",desc:["40 makis (sabor a elegir)","6 alitas BBQ","2 Inca Kola de 300 ml"],price:63.90,featured:true},
-{name:"Promo SushiBoom",desc:["30 makis (sabores a elegir)","6 alitas BBQ","2 Inca Kola de 300 ml"],price:53.90},
-{name:"Full Makis",desc:["40 makis (sabores a elegir)","1 Sanduiinch Furai","4 alitas BBQ","Pepsi 1 litro"],price:68.90,featured:true},
-{name:"Promo pa' mi no más",desc:["15 makis (sabores a elegir)","4 alitas","1 gaseosa de 300 ml"],price:33.90},
-{name:"30 makis + alitas + gaseosa",desc:["30 makis (sabores a elegir)","4 alitas BBQ o Búffalo","Gaseosa de 1 litro"],price:51.90},
-{name:"40 makis + alitas + Pepsi",desc:["40 makis (sabores a elegir)","4 alitas BBQ o Búffalo","Pepsi de 1 litro"],price:61.90}
-];
-const makis=[
-["Acevichado","Sakana furai y palta, cubierta con láminas de pescado y salsa acevichada.","pescado"],
-["Suu Maki","Sakana furai, palta y queso; por fuera guacamole, acevichado y chicharrón de calamar.","especial"],
-["Dragon","Sakana furai y queso, cubierto con salsa spicy flameada.","especial"],
-["Jalea Roll","Palta y sakana, bañado en salsa acevichada y chicharrón crocante.","pescado"],
-["California","Relleno de trucha, queso crema y palta, terminado con ajonjolí.","pescado"],
-["Leche de Tigre","Sakana furai y palta, cubierto de pescado y bañado en leche de tigre.","pescado"],
-["Tako Maki","Sakana furai empanizado y palta, cubierto con tartar de pulpo acevichado.","pescado"],
-["Crunch","Sakana furai, queso y palta, cubierto con crocantes y salsa de maracuyá.","furai"],
-["Katana","Sakana furai, queso y palta, envuelto en alga nori.","furai"],
-["Monkey Roll","Queso crema y plátano tempura, recubierto con plátano acaramelado y salsa de maracuyá.","especial"],
-["Kaleta","Queso crema y sakana furai, cubierto de salmón y limón con salsa de maracuyá.","pescado"],
-["Crispy","Palta, sakana furai y queso crema, empanizado por fuera.","furai"],
-["Salmon Batta","Sakana furai y queso crema, cubierto de salmón y harusame.","pescado"],
-["Imperial","Sakana furai y palta, cubierto de trucha y salsa spicy ligeramente picante.","pescado"],
-["Crispy Acevichado","Sakana furai, queso crema y palta, con salsa acevichada, cebolla, ají limo y culantro.","furai"],
-["Huancaína Roll","Sakana furai y palta, cubiertos con crema huancaína.","especial"],
-["Emperador","Sakana furai y queso crema, cubierto con láminas de palta, fideo de arroz y taré.","especial"],
-["Pasión Maki","Queso crema y sakana furai, cubierto de trucha, harusame, ajonjolí y salsa de maracuyá.","pescado"],
-["Pulpo Loco","Sakana furai y palta, cubiertos con trocitos de pulpo y salsa spicy.","pescado"],
-["Futari Maki","Sakana furai y queso crema, cubierto con láminas de mango y salsa de maracuyá.","especial"],
-["Tartar de Salmón","Sakana furai, queso y palta, con tartar de salmón por fuera.","pescado"],
-["Carretillero","Palta y sakana furai, bañado en leche de tigre y calamar frito.","pescado"],
-["Mozarella","Sakana furai y palta, cubiertos con queso mozzarella flameado.","especial"],
-["Guacamole","Pollo furai y queso, cubiertos de guacamole y wantán.","furai"],
-["Avocado","Sakana furai y queso crema, cubiertos con palta y salsa dulce de anguila.","especial"],
-["Chicken Chess","Pollo furai empanizado y queso crema, cubiertos con palta y salsa dulce de anguila.","furai"],
-["Trucha Spicy","Sakana furai, palta y pepino, cubiertos con tartar de trucha.","pescado"],
-["Furai Tartar","Queso crema, palta y sakana, cubiertos con tartar y salsa taré.","furai"]
-];
-let cart=[];let activeFilter="all";
-function money(n){return "S/ "+n.toFixed(2)}
-function addItem(name,price){const found=cart.find(x=>x.name===name);if(found)found.qty++;else cart.push({name,price,qty:1});updateCart();if(!document.getElementById("cartOverlay").classList.contains("open"))toggleCart()}
-function toggleCart(){document.getElementById("cartOverlay").classList.toggle("open")}
-function changeQty(i,d){cart[i].qty+=d;if(cart[i].qty<1)cart.splice(i,1);updateCart()}
-function updateCart(){const qty=cart.reduce((s,x)=>s+x.qty,0),total=cart.reduce((s,x)=>s+x.price*x.qty,0);document.getElementById("cartCount").textContent=qty;document.getElementById("cartTotal").textContent=money(total);const el=document.getElementById("cartItems");if(!cart.length){el.innerHTML='<p class="empty">Aún no agregas productos.</p>';return}el.innerHTML=cart.map((x,i)=>'<div class="cart-line"><div><strong>'+escapeHtml(x.name)+'</strong><small>'+money(x.price*x.qty)+'</small></div><div class="qty"><button aria-label="Quitar uno" onclick="changeQty('+i+',-1)">−</button><b>'+x.qty+'</b><button aria-label="Agregar uno" onclick="changeQty('+i+',1)">+</button></div></div>').join("")}
-function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function sendOrder(){if(!cart.length){alert("Agrega al menos un producto.");return}const notes=document.getElementById("orderNotes").value.trim();const total=cart.reduce((s,x)=>s+x.price*x.qty,0);let msg="Hola Suu Sushi 🍣, quisiera realizar este pedido:%0A%0A";cart.forEach(x=>{msg+="• "+x.qty+" x "+x.name+" — "+money(x.price*x.qty)+"%0A"});msg+="%0ATotal estimado: "+money(total);if(notes)msg+="%0AIndicaciones: "+notes;window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(decodeURIComponent(msg)),"_blank","noopener")}
-function renderPromos(){document.getElementById("promoGrid").innerHTML=promos.map((p,i)=>'<article class="promo-card '+(p.featured?"featured":"")+'"><span class="promo-label">'+(p.featured?"Selección Suu":"Promoción")+'</span><h3>'+p.name+'</h3><ul>'+p.desc.map(d=>"<li>"+d+"</li>").join("")+'</ul><div class="promo-bottom"><span class="promo-price">'+money(p.price)+'</span><button class="add" onclick=\'addItem('+JSON.stringify(p.name)+','+p.price+');\'>Agregar +</button></div></article>').join("")}
-function setFilter(f,el){activeFilter=f;document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));el.classList.add("active");renderMakis()}
-function renderMakis(){const term=document.getElementById("makiSearch").value.toLowerCase();const list=makis.filter(m=>(activeFilter==="all"||m[2]===activeFilter)&&(m[0]+" "+m[1]).toLowerCase().includes(term));document.getElementById("makiGrid").innerHTML=list.length?list.map(m=>'<article class="item-card"><div class="item-top"><h3>'+m[0]+'</h3><span class="price">S/ 18.90</span></div><p>'+m[1]+'</p><div class="item-bottom"><span>10 piezas</span><button class="add" onclick=\'addItem('+JSON.stringify("Maki "+m[0]+" (10 piezas)")+',18.90);\'>Agregar +</button></div></article>').join(""):'<p class="empty">No encontramos makis con esa búsqueda.</p>'}
-document.getElementById("year").textContent=new Date().getFullYear();renderPromos();renderMakis();updateCart();
-</script>
-</body></html>
+  <div class="top-bar">
+    <span class="badge-red">🛵 Solo Delivery</span>
+    <span>¡Atención exclusiva a domicilio en zonas cercanas a San Juan de Miraflores! • Pedidos al <strong>903570494</strong></span>
+  </div>
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo-wrap"><div class="logo-icon"><span class="santa-hat">🎅</span></div><div class="logo-text"><strong>SUU <span>SUSHI</span></strong><small>Delivery</small></div></a>
+      <ul class="nav-links">
+        <li><a href="#promociones">Promos y Combos</a></li><li><a href="#makis">Carta de Makis</a></li><li><a href="#alitas-extras">Sanduiinch y Alitas</a></li><li><a href="#cobertura">Cobertura Delivery</a></li>
+      </ul>
+      <div class="nav-actions"><button class="btn-cart" onclick="toggleCart()">🛒 Tu Pedido <span class="cart-count" id="cartCount">0</span></button></div>
+    </div>
+  </header>
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="delivery-pill">🛵 Servicio 100% Delivery • San Juan de Miraflores</div>
+        <h1>¡Prepárate para una <span>Experiencia Deliciosa!</span></h1>
+        <p>Disfruta de los mejores makis, alitas bañadas en salsa, sanduiinch furai y combos irresistibles directo en la puerta de tu casa. Elige tus sabores favoritos y arma tu pedido hoy.</p>
+        <div class="hero-cta-group">
+          <a href="https://wa.me/51903570494?text=Hola%20Suu%20Sushi%20Delivery%2C%20quisiera%20hacer%20un%20pedido" target="_blank" rel="noopener" class="btn-whatsapp">📲 Pedir por WhatsApp: 903570494</a>
+          <a href="#makis" class="btn-outline">Ver Carta Completa</a>
+        </div>
+        <div class="hero-meta">
+          <div>📍 <strong>Cobertura:</strong> Radio aproximado de 5 km desde 5 de Mayo, SJM</div>
+          <div>📸 <strong>Instagram:</strong> Suu Sushi</div>
+          <div>🛵 <strong>Modalidad:</strong> Solo Delivery</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-ribbon">🔥 Combo Estrella</div><h2>Combo Crush</h2><div class="subtitle">Ideal para compartir y disfrutar al máximo</div>
+        <ul><li>40 Makis (Sabor a elegir)</li><li>6 Alitas a la BBQ</li><li>2 Gaseosas Inca Kola de 300 ml</li></ul>
+        <div class="hero-price-box"><span>S/ 63.90</span><button class="btn-whatsapp" style="padding: 0.6rem 1.1rem; font-size: 0.9rem;" onclick="addToCart('Combo Crush (40 Makis + 6 Alitas BBQ + 2 Inca Kola 300ml)', 63.90)">+ Agregar</button></div>
+      </div>
+    </div>
+  </section>
+  <section id="promociones" class="promos-section">
+    <div class="container">
+      <div class="section-header"><span class="section-tag">¡Explosión de Sabores!</span><h2>Combos & Promociones Especiales</h2><p>Arma tu combinación perfecta con tus makis favoritos, alitas y bebidas heladas directo por delivery.</p></div>
+      <div class="promos-grid">
+        <div class="promo-card"><span class="promo-badge">Promo 1 • Inca Kola Gratis</span><div><h3>30 Piezas + 4 Alitas</h3><ul class="promo-details"><li>30 piezas de makis (Sabor a elegir)</li><li>4 piezas de alitas a la BBQ</li><li>🎁 <strong>Gratis:</strong> 1 Inca Kola 300 ml</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 45.90</span><button class="btn-add" onclick="addToCart('Promo 1: 30 Makis + 4 Alitas BBQ + Inca Kola 300ml Gratis', 45.90)">+ Agregar</button></div></div>
+        <div class="promo-card"><span class="promo-badge">Promo 2 • Inca Kola Gratis</span><div><h3>20 Piezas + 4 Alitas</h3><ul class="promo-details"><li>20 piezas de makis (Sabor a elegir)</li><li>4 piezas de alitas a la BBQ</li><li>🎁 <strong>Gratis:</strong> 1 Inca Kola 300 ml</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 37.90</span><button class="btn-add" onclick="addToCart('Promo 2: 20 Makis + 4 Alitas BBQ + Inca Kola 300ml Gratis', 37.90)">+ Agregar</button></div></div>
+        <div class="promo-card mint-card"><span class="promo-badge red">Combo Crush</span><div><h3>40 Makis + 6 Alitas</h3><ul class="promo-details"><li>40 Makis (Sabor a elegir)</li><li>6 alitas a la BBQ</li><li>2 gaseosas Inca Kola de 300 ml</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 63.90</span><button class="btn-add" onclick="addToCart('Combo Crush (40 Makis + 6 Alitas BBQ + 2 Inca Kola 300ml)', 63.90)">+ Agregar</button></div></div>
+        <div class="promo-card"><span class="promo-badge">Promo SushiBoom</span><div><h3>30 Makis + 6 Alitas</h3><ul class="promo-details"><li>30 Makis (Sabor a elegir)</li><li>6 alitas a la BBQ</li><li>2 gaseosas Inca Kola de 300 ml</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 53.90</span><button class="btn-add" onclick="addToCart('Promo SushiBoom (30 Makis + 6 Alitas BBQ + 2 Inca Kola 300ml)', 53.90)">+ Agregar</button></div></div>
+        <div class="promo-card mint-card"><span class="promo-badge red">Full Makis 👑</span><div><h3>40 Makis + Sanduiinch Furai</h3><ul class="promo-details"><li>40 Makis (Sabor a elegir)</li><li>1 Sanduiinch furai</li><li>4 piezas de alitas BBQ</li><li>1 gaseosa Pepsi de 1 Lt.</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 68.90</span><button class="btn-add" onclick="addToCart('Combo Full Makis (40 Makis + 1 Sanduiinch Furai + 4 Alitas BBQ + Pepsi 1L)', 68.90)">+ Agregar</button></div></div>
+        <div class="promo-card"><span class="promo-badge">Personal</span><div><h3>Promo pa' mi no más</h3><ul class="promo-details"><li>15 piezas de makis (Sabor a elegir)</li><li>4 alitas</li><li>1 gaseosa 300 ml</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 33.90</span><button class="btn-add" onclick="addToCart('Promo pa mi no mas (15 Makis + 4 Alitas + Gaseosa 300ml)', 33.90)">+ Agregar</button></div></div>
+        <div class="promo-card"><span class="promo-badge">Con Gaseosa 1 Lt</span><div><h3>30 Makis + Alitas + 1 Lt</h3><ul class="promo-details"><li>30 Makis (Sabor a elegir)</li><li>4 alitas a la BBQ o Búffalo</li><li>1 gaseosa de 1 Lt</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 51.90</span><button class="btn-add" onclick="addToCart('Promo 30 Makis + 4 Alitas (BBQ o Búffalo) + Gaseosa 1 Lt', 51.90)">+ Agregar</button></div></div>
+        <div class="promo-card"><span class="promo-badge">Con Pepsi 1 Lt</span><div><h3>40 Makis + Alitas + Pepsi 1 Lt</h3><ul class="promo-details"><li>40 Makis (Sabor a elegir)</li><li>4 alitas a la BBQ o Búffalo</li><li>1 gaseosa Pepsi de 1 Lt</li></ul></div><div class="promo-footer"><span class="price-pill">S/ 61.90</span><button class="btn-add" onclick="addToCart('Promo 40 Makis + 4 Alitas (BBQ o Búffalo) + Pepsi 1 Lt', 61.90)">+ Agregar</button></div></div>
+      </div>
+      <div class="tables-grid">
+        <div class="promo-box-panel"><h3>🍣 Promociones de Solo Makis</h3>
+          <div class="promo-row"><div class="promo-row-info"><strong>20 PIEZAS</strong><span>2 Variedades a elegir</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 36.00</span><button class="btn-add" onclick="addToCart('Promo 20 Piezas de Makis (2 Variedades)', 36.00)">+</button></div></div>
+          <div class="promo-row"><div class="promo-row-info"><strong>30 PIEZAS</strong><span>3 Variedades a elegir</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 46.00</span><button class="btn-add" onclick="addToCart('Promo 30 Piezas de Makis (3 Variedades)', 46.00)">+</button></div></div>
+          <div class="promo-row"><div class="promo-row-info"><strong>40 PIEZAS</strong><span>4 Variedades a elegir</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 58.00</span><button class="btn-add" onclick="addToCart('Promo 40 Piezas de Makis (4 Variedades)', 58.00)">+</button></div></div>
+          <div class="promo-row"><div class="promo-row-info"><strong>50 PIEZAS</strong><span>5 Variedades a elegir</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 70.00</span><button class="btn-add" onclick="addToCart('Promo 50 Piezas de Makis (5 Variedades)', 70.00)">+</button></div></div>
+          <div class="promo-row"><div class="promo-row-info"><strong>60 PIEZAS</strong><span>6 Variedades a elegir</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 80.00</span><button class="btn-add" onclick="addToCart('Promo 60 Piezas de Makis (6 Variedades)', 80.00)">+</button></div></div>
+        </div>
+        <div class="promo-box-panel"><h3>🎄 Promociones Extras</h3>
+          <div class="promo-row"><div class="promo-row-info"><strong>20 piezas de makis (2 sabores)</strong><span>Válido Martes y Jueves</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 25.00</span><button class="btn-add" onclick="addToCart('Promo Extra: 20 piezas de makis 2 sabores (Martes y Jueves)', 25.00)">+</button></div></div>
+          <div class="promo-row"><div class="promo-row-info"><strong>20 piezas de makis 2 sabores + 6 alitas BBQ</strong><span>Válido todos los días</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 47.00</span><button class="btn-add" onclick="addToCart('Promo Extra: 20 makis 2 sabores + 6 alitas BBQ', 47.00)">+</button></div></div>
+          <div class="promo-row"><div class="promo-row-info"><strong>30 piezas de makis 3 sabores + 6 alitas BBQ</strong><span>Válido todos los días</span></div><div class="promo-row-action"><span class="promo-row-price">S/ 57.90</span><button class="btn-add" onclick="addToCart('Promo Extra: 30 makis 3 sabores + 6 alitas BBQ', 57.90)">+</button></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="makis" class="makis-section">
+    <div class="container"><div class="section-header"><span class="section-tag">28 Variedades • 10 Piezas c/u</span><h2>Nuestra Carta de Makis</h2><p>Todos nuestros makis individuales vienen en presentación de 10 piezas a <strong>S/ 18.90</strong>, o elígelos dentro de nuestras promociones.</p></div>
+      <div class="search-filter-bar"><input type="text" id="makiSearch" class="search-input" placeholder="🔍 Busca tu maki favorito (ej. Acevichado, Maracuyá, Trucha, Pollo...)" onkeyup="filterMakis()" /></div>
+      <div class="makis-grid" id="makisGrid"></div>
+    </div>
+  </section>
+  <section id="alitas-extras" class="extras-section">
+    <div class="container"><div class="section-header"><span class="section-tag">Complementos Irresistibles</span><h2>Sanduiinch, Alitas & Bebidas</h2><p>Acompaña tus makis con nuestras alitas bañadas con papas nativas, sanduiinch furai y bebidas heladas.</p></div>
+      <div class="extras-columns">
+        <div class="category-card"><h3>🥪 Sanduiinch</h3>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>SANDUIINCH</strong><span>S/ 22.00</span></div><p>Relleno de queso crema, palta, salmón, frito por fuera.</p><button class="btn-add" onclick="addToCart('Sanduiinch (Queso crema, palta, salmón)', 22.00)">+ Agregar al pedido</button></div>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>SANDUIINCH FURAI MANGO</strong><span>S/ 22.00</span></div><p>Relleno de mango, queso crema, palta y salmón, frito por fuera.</p><button class="btn-add" onclick="addToCart('Sanduiinch Furai Mango', 22.00)">+ Agregar al pedido</button></div>
+        </div>
+        <div class="category-card"><h3>🍗 Alitas (Con Papas Nativas)</h3>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>ALITAS ACEVICHADAS</strong><span>6 pzs S/ 20.00 | 12 pzs S/ 40.00</span></div><p>Alitas en salsa acevichada/BBQ más papas nativas.</p><div class="dual-btns"><button class="btn-add" onclick="addToCart('Alitas Acevichadas (6 piezas + papas nativas)', 20.00)">+ 6 pzs (S/ 20)</button><button class="btn-add" onclick="addToCart('Alitas Acevichadas (12 piezas + papas nativas)', 40.00)">+ 12 pzs (S/ 40)</button></div></div>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>ALITAS BBQ</strong><span>6 pzs S/ 20.00 | 12 pzs S/ 40.00</span></div><p>Alitas bañadas en salsa a la BBQ más papas nativas.</p><div class="dual-btns"><button class="btn-add" onclick="addToCart('Alitas BBQ (6 piezas + papas nativas)', 20.00)">+ 6 pzs (S/ 20)</button><button class="btn-add" onclick="addToCart('Alitas BBQ (12 piezas + papas nativas)', 40.00)">+ 12 pzs (S/ 40)</button></div></div>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>ALITAS BÚFFALO (Picante)</strong><span>6 pzs S/ 20.00 | 12 pzs S/ 40.00</span></div><p>Alitas búffalo (picante) más papas nativas.</p><div class="dual-btns"><button class="btn-add" onclick="addToCart('Alitas Búffalo Picante (6 piezas + papas nativas)', 20.00)">+ 6 pzs (S/ 20)</button><button class="btn-add" onclick="addToCart('Alitas Búffalo Picante (12 piezas + papas nativas)', 40.00)">+ 12 pzs (S/ 40)</button></div></div>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>ALITAS CRISPY</strong><span>6 pzs S/ 20.00 | 12 pzs S/ 40.00</span></div><p>Alitas crispy más papas nativas y salsa Spicy.</p><div class="dual-btns"><button class="btn-add" onclick="addToCart('Alitas Crispy (6 piezas + papas nativas y salsa Spicy)', 20.00)">+ 6 pzs (S/ 20)</button><button class="btn-add" onclick="addToCart('Alitas Crispy (12 piezas + papas nativas y salsa Spicy)', 40.00)">+ 12 pzs (S/ 40)</button></div></div>
+        </div>
+        <div class="category-card"><h3>🥤 Bebidas / Extras</h3>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>Gaseosa Pepsi de 1 Lt.</strong><span>S/ 6.00</span></div><p>Botella familiar de 1 litro bien helada.</p><button class="btn-add" onclick="addToCart('Gaseosa Pepsi de 1 Lt.', 6.00)">+ Agregar</button></div>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>Gaseosa Inca Kola de 300 ml</strong><span>S/ 3.50</span></div><p>Botella personal de 300 ml.</p><button class="btn-add" onclick="addToCart('Gaseosa Inca Kola de 300 ml', 3.50)">+ Agregar</button></div>
+          <div class="menu-item-row"><div class="menu-item-top"><strong>Salsas Extras</strong><span>S/ 2.00</span></div><p>Porción adicional de salsa acevichada, maracuyá, taré o spicy.</p><button class="btn-add" onclick="addToCart('Salsa Extra', 2.00)">+ Agregar</button></div>
+        </div>
+      </div>
+      <div id="cobertura" class="delivery-banner"><div><h3>🛵 ¡Sushi a Domicilio cerca de San Juan de Miraflores!</h3><p>Trabajamos bajo modalidad <strong>100% Delivery</strong> (sin atención en salón). Nuestra cobertura es de aproximadamente <strong>5 km desde 5 de Mayo, San Juan de Miraflores</strong>. Escríbenos para confirmar si llegamos a tu dirección.</p></div><div style="text-align: center;"><a href="https://wa.me/51903570494?text=Hola%20Suu%20Sushi%20Delivery%2C%20quisiera%20consultar%20cobertura%20y%20hacer%20un%20pedido" target="_blank" rel="noopener" class="btn-whatsapp" style="background: var(--dark-950); color: var(--mint-300); width: 100%; justify-content: center;">📞 WhatsApp: 903570494</a></div></div>
+    </div>
+  </section>
+  <footer><div class="footer-info"><span>🛵 Sushi a Domicilio (Solo Delivery)</span><span>•</span><a href="https://wa.me/51903570494" target="_blank" rel="noopener">📲 WhatsApp: 903570494</a><span>•</span><span>📸 Instagram: Suu Sushi</span><span>•</span><span>📍 Cobertura aproximada de 5 km desde 5 de Mayo, SJM</span></div><p style="color: var(--text-muted); font-size: 0.85rem;">© Suu Sushi Delivery — Todos los derechos reservados.</p></footer>
+  <a href="https://wa.me/51903570494?text=Hola%20Suu%20Sushi%20Delivery%2C%20quiero%20realizar%20un%20pedido" target="_blank" rel="noopener" class="whatsapp-float">📲 Pedir: 903570494</a>
+  <div class="cart-overlay" id="cartOverlay" onclick="if(event.target === this) toggleCart()"><div class="cart-drawer">
+    <div class="cart-header"><h3>🛵 Tu Pedido Delivery</h3><button class="close-cart" onclick="toggleCart()">&times;</button></div>
+    <div class="cart-items" id="cartItems"><p style="color: var(--text-muted); text-align: center; margin-top: 2rem;">Aún no has agregado productos. Selecciona tus makis o promos favoritas.</p></div>
+    <div class="cart-footer"><textarea id="orderNotes" class="cart-notes" rows="2" placeholder="Indica aquí los sabores de makis elegidos para tu promo y tu distrito..."></textarea>
+      <div style="display: flex; justify-content: space-between; font-weight: 800; font-size: 1.15rem; margin-bottom: 0.85rem;"><span>Total estimado:</span><span style="color: var(--mint-300);" id="cartTotal">S/ 0.00</span></div>
+      <button class="btn-whatsapp" style="width: 100%; justify-content: center;" onclick="sendWhatsAppOrder()">Enviar Pedido al 903570494</button>
+    </div>
+  </div></div>
+  <script>
+    const makisData = [
+      { name: "ACEVICHADO", desc: "Sakana furai y palta, cubierta con láminas de pescado, bañado en salsa acevichado.", price: 18.90 },
+      { name: "SUU MAKI", desc: "Sakana furai, palta y queso, por fuera guacamole, acevichado y coronado con chicharrón de calamar.", price: 18.90 },
+      { name: "DRAGON", desc: "Sakana furai, queso cubierto con salsa spicy flameado.", price: 18.90 },
+      { name: "JALEA ROLL", desc: "Palta sakana bañado en salsa acevichada y chicharrón crocante.", price: 18.90 },
+      { name: "CALIFORNIA", desc: "Relleno de trucha, queso crema y palta, terminado con toques de ajonjolí.", price: 18.90 },
+      { name: "LECHE DE TIGRE", desc: "Sakana furai y palta, cubierto de pescado y bañado en leche de tigre.", price: 18.90 },
+      { name: "TAKO MAKI", desc: "Relleno de sacana furai empanizado y palta, cubierto de un tartar de pulpo acevichado.", price: 18.90 },
+      { name: "CRUNCH", desc: "Sakana furai, queso y palta, cubierto con chispas crocantes y salsa de maracuyá.", price: 18.90 },
+      { name: "KATANA", desc: "Sakana furai queso y palta, envuelto en alga nori.", price: 18.90 },
+      { name: "MONKEY ROLL", desc: "Relleno de queso crema y plátano tempura, recubierto con plátano acaramelado y salsa de maracuyá.", price: 18.90 },
+      { name: "KALETA", desc: "Relleno de queso crema y Sakana furai cubierto de salmón y láminas de limón bañado en salsa de maracuyá.", price: 18.90 },
+      { name: "CRISPY", desc: "Relleno de palta y sakana furai y queso crema, empanizado por fuera.", price: 18.90 },
+      { name: "SALMON BATTA", desc: "Sakena furai y queso crema cubierto de salmón y harusame.", price: 18.90 },
+      { name: "IMPERIAL", desc: "Sakana furai y palta, cubierto de trucha y bañado en salsa spicy, ligeramente picante.", price: 18.90 },
+      { name: "CRISPY ACEVICHADO", desc: "Sakana furai, queso crema y palta, coronado con salsa acevichado y toques de cebolla, ají limo y culantro.", price: 18.90 },
+      { name: "HUANCAINA ROLL", desc: "Sakana furai y palta cubierta en crema huancaína.", price: 18.90 },
+      { name: "EMPERADOR", desc: "Sakana furai y queso crema, cubierto con láminas de palta, fideo de arroz y taré.", price: 18.90 },
+      { name: "PASION MAKI", desc: "Relleno de queso crema sakana furai cubierto de trucha harusame, ajonjolí bañado de salsa de maracuyá.", price: 18.90 },
+      { name: "PULPO LOCO", desc: "Sakana furai y palta, cubierta en trocitos de pulpo y salsa spicy, ligeramente picante.", price: 18.90 },
+      { name: "FUTARI MAKI", desc: "Sakana furai y queso crema cubierto de láminas de mango y bañado en salsa de maracuyá.", price: 18.90 },
+      { name: "TARTAR DE SALMÓN", desc: "Sakana furai queso y palta, por fuera tartar de salmón.", price: 18.90 },
+      { name: "CARRETILLERO", desc: "Palta y sakana furai bañado en leche de tigre y calamar frito.", price: 18.90 },
+      { name: "MOZARELLA", desc: "Sakana furai y palta, cubierto con queso mozarella flameado.", price: 18.90 },
+      { name: "GUACAMOLE", desc: "Pollo furai y queso cubierto de guacamole y wantán.", price: 18.90 },
+      { name: "AVOCADO", desc: "Sakano furai y queso crema, cubierto con palta y bañado en salsa dulce de anguila.", price: 18.90 },
+      { name: "CHICKEN CHESS", desc: "Pollo furai con empanizado y queso crema cubierto con palta y bañado en salsa dulce de anguila.", price: 18.90 },
+      { name: "TRUCHA SPICY", desc: "Sakana furai palta y pepino, cubierto de tartar de trucha.", price: 18.90 },
+      { name: "FURAI TARTAR", desc: "Relleno de queso crema, palta y sakana cubierta de tartar y salsa taré.", price: 18.90 }
+    ];
+    let cart = [];
+    function renderMakis(list) {
+      const grid = document.getElementById("makisGrid");
+      grid.innerHTML = list.map(maki => `
+        <div class="maki-card"><div><div class="maki-header"><h3>${maki.name}</h3><span class="maki-price-tag">S/ ${maki.price.toFixed(2)}</span></div><p class="maki-desc">${maki.desc}</p></div>
+        <div class="maki-footer"><span>10 piezas</span><button class="btn-add" style="border-color: #090d0b; color: #090d0b;" onclick="addToCart('Maki ${maki.name} (10 pzs)', ${maki.price})">+ Agregar</button></div></div>
+      `).join("");
+    }
+    function filterMakis() {
+      const term = document.getElementById("makiSearch").value.toLowerCase();
+      const filtered = makisData.filter(m => m.name.toLowerCase().includes(term) || m.desc.toLowerCase().includes(term));
+      renderMakis(filtered);
+    }
+    function toggleCart() { document.getElementById("cartOverlay").classList.toggle("open"); }
+    function addToCart(name, price) {
+      const existing = cart.find(item => item.name === name);
+      if (existing) existing.qty += 1; else cart.push({ name, price, qty: 1 });
+      updateCartUI();
+      if (!document.getElementById("cartOverlay").classList.contains("open")) toggleCart();
+    }
+    function changeQty(index, delta) {
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) cart.splice(index, 1);
+      updateCartUI();
+    }
+    function updateCartUI() {
+      const countEl = document.getElementById("cartCount");
+      const itemsEl = document.getElementById("cartItems");
+      const totalEl = document.getElementById("cartTotal");
+      const totalQty = cart.reduce((acc, item) => acc + item.qty, 0);
+      const totalPrice = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+      countEl.textContent = totalQty; totalEl.textContent = `S/ ${totalPrice.toFixed(2)}`;
+      if (cart.length === 0) {
+        itemsEl.innerHTML = `<p style="color: var(--text-muted); text-align: center; margin-top: 2rem;">Aún no has agregado productos. Selecciona tus makis o promos favoritas.</p>`;
+        return;
+      }
+      itemsEl.innerHTML = cart.map((item, idx) => `
+        <div class="cart-item"><div><strong style="font-size: 0.92rem; display: block;">${item.name}</strong><span style="color: var(--mint-300); font-size: 0.85rem; font-weight: 700;">S/ ${(item.price * item.qty).toFixed(2)}</span></div>
+        <div class="cart-item-qty"><button class="qty-btn" onclick="changeQty(${idx}, -1)">-</button><span>${item.qty}</span><button class="qty-btn" onclick="changeQty(${idx}, 1)">+</button></div></div>
+      `).join("");
+    }
+    function sendWhatsAppOrder() {
+      if (cart.length === 0) { alert("Agrega al menos un producto a tu pedido antes de enviarlo."); return; }
+      const notes = document.getElementById("orderNotes").value.trim();
+      const totalPrice = cart.reduce((acc, item) => acc + item.price * item.qty, 0);
+      let message = "Hola *Suu Sushi Delivery* 🍣🛵, quisiera realizar el siguiente pedido:\\n\\n";
+      cart.forEach(item => { message += `• ${item.qty}x ${item.name} — S/ ${(item.price * item.qty).toFixed(2)}\\n`; });
+      message += `\\n*Total:* S/ ${totalPrice.toFixed(2)}`;
+      if (notes) message += `\\n*Sabores / Distrito:* ${notes}`;
+      const url = `https://wa.me/51903570494?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+    renderMakis(makisData);
+  </script>
+</body>
+</html>
